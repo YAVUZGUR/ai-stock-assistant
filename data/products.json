@@ -1,0 +1,10 @@
+[
+  { "Id": 1, "Name": "Keyboard", "Category": "Computer", "Stock": 15, "Price": 650.00 },
+  { "Id": 2, "Name": "Mouse", "Category": "Computer", "Stock": 25, "Price": 320.00 },
+  { "Id": 3, "Name": "Monitor", "Category": "Computer", "Stock": 8, "Price": 4500.00 },
+  { "Id": 4, "Name": "USB Drive", "Category": "Storage", "Stock": 40, "Price": 180.00 },
+  { "Id": 5, "Name": "SSD 500GB", "Category": "Storage", "Stock": 12, "Price": 1400.00 },
+  { "Id": 6, "Name": "Headphones", "Category": "Accessory", "Stock": 18, "Price": 750.00 },
+  { "Id": 7, "Name": "Webcam", "Category": "Accessory", "Stock": 3, "Price": 900.00 },
+  { "Id": 8, "Name": "HDMI Cable", "Category": "Cable", "Stock": 30, "Price": 120.00 }
+]
